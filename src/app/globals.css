@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ECE8E2;
+  --panel: #FFFFFF;
+  --border: #D8D2CA;
+  --text-strong: #1F1F1F;
+  --text-normal: #3E3E3E;
+  --accent-primary: #9E2F2F;
+  --accent-primary-hover: #872626;
+  --accent-highlight: #C9A96E;
+  --chart-1: #9E2F2F;
+  --chart-2: #1F1F1F;
+  --chart-3: #C9A96E;
+  --chart-4: #7A7A7A;
+  --chart-5: #D8D4CF;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove number input spinners globally */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
